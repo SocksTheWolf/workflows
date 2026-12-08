@@ -35,7 +35,7 @@ jobs:
 
       - name: Read packages.json
         id: package_read
-        uses: socksthewolf/github-action-json@16bc21c07e9d1742439f43d3060f2debce83b247
+        uses: socksthewolf/github-action-json@1c2bafea976865a9054efa8d7a4abd4248a0b500
         with:
           path: "package.json"
 
