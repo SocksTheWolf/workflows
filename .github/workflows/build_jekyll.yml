@@ -169,7 +169,7 @@ jobs:
 
         # Convert jekyll redirects into CF redirects
       - name: Redirect Update
-        uses: socksthewolf/jekyll-cloudflare-redirects@fd36cd0fb322dda1a28056b8413c7d4c97c70566
+        uses: socksthewolf/jekyll-cloudflare-redirects@50e0af53449ac1e4e6e1047303e7a5794ca3f62b
 
         # Take everything in our runtime and punt it to Cloudflare
         # Upload directory to CF
