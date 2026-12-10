@@ -372,46 +372,46 @@ jobs:
           # Install Wrangler or Install Packages
           if [[ "$NEEDS_WRANGLER" == "true" ]]; then
             echo "Installing wrangler latest..."
-            npm install wrangler@latest --prefer-online $WRANGLER_SAVE $DEFAULT_NPM_FLAGS
+            npm i wrangler@latest --prefer-online $WRANGLER_SAVE $DEFAULT_NPM_FLAGS
             echo "---"
           elif [[ "$HAS_OVERRIDES" == "true" ]]; then
             echo "Installing Packages"
-            npm install --save-dev $DEFAULT_NPM_FLAGS
+            npm i --save-dev $DEFAULT_NPM_FLAGS
             echo "---"
           fi
 
           # Install Workers Types if needed
           if [[ "$NEEDS_CF_TYPES" == "true" ]]; then
             echo "Install latest CF types..."
-            npm install $WORKERS_TYPES@latest --save-dev --prefer-online $DEFAULT_NPM_FLAGS
+            npm i $WORKERS_TYPES@latest --save-dev --prefer-online $DEFAULT_NPM_FLAGS
             echo "---"
           fi
 
           # Install the latest ESLint if needed
           if [[ "$NEEDS_ESLINT" == "true" ]]; then
             echo "Installing latest eslint"
-            npm install eslint@latest @eslint/js@latest globals@latest jiti@latest --save-optional --prefer-online $DEFAULT_NPM_FLAGS
+            npm i eslint@latest @eslint/js@latest globals@latest jiti@latest --save-optional --prefer-online $DEFAULT_NPM_FLAGS
             echo "---"
           fi
 
           # Install latest typescript eslint
           if [[ "$NEEDS_TYPESCRIPT_ESLINT" == "true" ]]; then
             echo "Installing latest eslint typescript"
-            npm install typescript-eslint@latest --save-optional --prefer-online $DEFAULT_NPM_FLAGS
+            npm i typescript-eslint@latest --save-optional --prefer-online $DEFAULT_NPM_FLAGS
             echo "---"
           fi
 
           # Install the latest Hono if needed
           if [[ "$NEEDS_HONO" == "true" ]]; then
             echo "Install latest Hono v4"
-            npm install hono@~4 --save --prefer-online $DEFAULT_NPM_FLAGS
+            npm i hono@~4 --save --prefer-online $DEFAULT_NPM_FLAGS
             echo "---"
           fi
 
           # Install latest Hono config if needed
           if [[ "$NEEDS_HONO" == "true" ]] && [[ "$NEEDS_ESLINT" == "true" ]]; then
             echo "Installing latest Hono v2 ESlint Configs"
-            npm install @hono/eslint-config@~2 --save-optional --prefer-online $DEFAULT_NPM_FLAGS
+            npm i @hono/eslint-config@~2 --save-optional --prefer-online $DEFAULT_NPM_FLAGS
             echo "---"
           fi
 
