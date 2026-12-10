@@ -35,3 +35,6 @@ updates:
       npm_updates:
         patterns:
           - '*'
+        update-types:
+          - minor
+          - patch
