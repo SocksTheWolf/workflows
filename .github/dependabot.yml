@@ -30,11 +30,14 @@ updates:
       interval: "daily"
     cooldown:
       default-days: 2
-    versioning-strategy: increase
+    versioning-strategy: increase-if-necessary
     groups:
       npm_updates:
         patterns:
           - '*'
+        exclude-patterns:
+          - 'hono'
+    ignore:
+      - dependency-name: 'hono'
         update-types:
-          - "minor"
-          - "patch"
+          - 'version-update:semver-major'
