@@ -157,7 +157,7 @@ jobs:
 
       - name: Make Release
         if: ${{ steps.commit.outcome == 'success' }}
-        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5
         with:
           repository: ${{ matrix.repo.full_name }}
           token: ${{ secrets.CREATE_PR_TOKEN || secrets.GITHUB_TOKEN }}
